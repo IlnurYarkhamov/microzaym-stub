@@ -3,3 +3,9 @@ server:
 
 stub:
   delay-seconds: 4
+
+logging:
+  level:
+    com.microloan.stub: DEBUG
+  file:
+    name: logs/stub-test2.log

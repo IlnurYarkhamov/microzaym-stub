@@ -38,3 +38,12 @@ management:
       prometheus:
         enabled: true
 
+logging:
+  level:
+    root: INFO
+    com.microloan.stub: DEBUG
+    org.springframework.web: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/stub.log
